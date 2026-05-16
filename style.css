@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+ /* background:#0a1345; */
+
+    background-image: linear-gradient(to right, #3a4091a8, rgba(129, 36, 87, 0.923));
+}
+
+.head {
+
+    background-color:rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.navbar {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+
+
+.logo {
+    color: #fff;
+    font-size: 30px;
+    font-weight: 800;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.navbar ul li {
+    display: inline-block;
+    margin: 0 60px;
+}
+
+.navbar ul li a {
+
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.7s;
+
+}
+
+.navbar ul li a:hover {
+
+    color: rgba(51, 119, 255, 0.705);
+    transform: scale(1.1);
+}
+
+
+.main {
+
+    color: #fff;
+    text-align: center;
+    margin-top: 200px;
+
+}
+
+.main h1 {
+
+    font-size: 40px;
+    font-weight: 800;
+    padding: 20px;
+    letter-spacing: 1px;
+
+}
+
+.main p {
+
+    margin-top: 50px;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    text-transform:uppercase;
+
+}
+
+.main a button {
+
+    margin-top: 50px;
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: 500;
+    border-radius: 7px;
+    border: 2px solid transparent;
+    transition: 0.5s;
+}
+
+.main a button:hover {
+
+    border: 2px solid rgba(146, 146, 248, 0.21);
+    background: transparent;
+    color: #fff;
+    transform: translateY(-10px);
+
+}

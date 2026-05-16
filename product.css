@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+
+    background-color: #000218;
+
+    /* background-image: linear-gradient(to right, #27086af2, rgba(1, 122, 136, 0.625)); */
+}
+
+.head {
+
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.navbar {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+
+
+.logo {
+    color: #fff;
+    font-size: 30px;
+    font-weight: 800;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.navbar ul li {
+    display: inline-block;
+    margin: 0 60px;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.5s;
+
+}
+
+.navbar ul li a:hover {
+
+    color: rgba(51, 119, 255, 0.705);
+    transform: scale(1.1s);
+
+}
+
+.cards {
+
+    /* background-color: #fff; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-top: 250px;
+    width: 100%;
+    height: 100%;
+}
+
+.card {
+
+    background-color: #17043f79;
+    color: #fff;
+    width: 300px;
+    text-align: center;
+    padding: 30px 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(52, 152, 219, 0.5);
+    transition: 0.5s ease;
+    border: 1px solid rgba(52, 152, 219, 0.3);
+
+}
+
+.card:hover {
+
+    transform: translatey(-10px);
+}
+
+.cards .card button {
+
+    background-color: #051b54;
+    color: #fff;
+    margin-top: 30px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: 2px solid transparent;
+    font-size: 20px;
+    font-weight: 500;
+    transition: 0.7s;
+    box-shadow: 0 0 10px rgba(52, 152, 219, 0.5);
+
+}
+
+.cards .card button:hover {
+
+    border: 1px solid #08428d;
+    background: transparent;
+    transform: translateY(-10px);
+
+}
+
+.card h3 {
+
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.card p {
+
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}

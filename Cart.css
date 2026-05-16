@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+
+    background-color: #000218;
+    color: #fff;
+
+    /* background-image: linear-gradient(to right, #27086af2, rgba(1, 122, 136, 0.625)); */
+}
+
+.head {
+
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.navbar {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+
+
+.logo {
+    color: #fff;
+    font-size: 30px;
+    font-weight: 800;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.navbar ul li {
+    display: inline-block;
+    margin: 0 60px;
+}
+
+.navbar ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 0.5s;
+
+}
+
+.navbar ul li a:hover {
+
+    color: rgba(51, 119, 255, 0.705);
+    transform: scale(1.1s);
+
+}
+
+.shopping_cart{
+
+    display: grid;
+    grid-template-columns: 1fr 1fr ;
+    grid-template-rows: 100px 1fr;
+} 
+
+.shopping_cart h2{
+
+    grid-area: 1 / 1 / 2 / 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: red;
+}
+
+.shopping_cart .tabels{
+
+    grid-area: 2 / 1 / 3 / 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 100px ;
+
+}
+
+.tabels table{
+
+    width: 500px ;
+    height: 500px;
+    text-align: center;
+    border-radius: 10px ;
+
+}
